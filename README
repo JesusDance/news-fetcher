@@ -1,0 +1,13 @@
+# News-api-client
+
+## Description:
+A CLI tool for getting api-news like https://newsapi.org
+Use main.py for starting.
+
+## Features:
+- OOP
+- Requests library for getting json data
+- working with json files (read, write, load)
+- handling HTTP errors
+- using dotenv library for hide api key
+- Pytest with requests_mock fixture, using tmp_path fixture and pathlib for managing test file

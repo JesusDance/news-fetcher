@@ -1,0 +1,15 @@
+.venv/
+venv/
+.env
+.env*
+
+news.json
+
+__pycache__/
+*.py[cod]
+
+.vscode/
+.idea/
+
+.coverage
+.pytest_cache/
